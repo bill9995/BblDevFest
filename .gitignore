@@ -1,0 +1,30 @@
+## .NET / ASP.NET Core
+bin/
+obj/
+out/
+
+## User-specific / local files
+appsettings.Local.json
+*.user
+*.suo
+*.cache
+*.log
+
+## Visual Studio / VS Code
+.vs/
+.vscode/
+*.code-workspace
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+packages/
+*.snupkg
+
+## Test results
+TestResults/
+coverage/
+*.trx
